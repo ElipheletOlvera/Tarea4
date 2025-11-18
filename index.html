@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea JS Básico - IPN UPIIT</title>
+    <style>
+        /* Un poco de CSS para que se vea ordenado */
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .ejercicio { border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; }
+        .error { color: red; } /* Estilo para el error del Ejercicio 6 */
+    </style>
+</head>
+<body>
+
+    <h1>Ejercicios Básicos de JavaScript - DAW</h1>
+
+    <div class="ejercicio">
+        <h3>1. Cambiar Contenido</h3>
+        <p id="parrafo1">Texto original</p>
+        <button onclick="cambiarTexto()">Cambiar texto</button>
+    </div>
+
+    <div class="ejercicio">
+        <h3>2. Agregar Elementos a Lista</h3>
+        <input type="text" id="itemInput" placeholder="Escribe un elemento...">
+        <button id="agregarBtn">Agregar</button>
+        <ul id="listaVacia"></ul>
+    </div>
+
+    <div class="ejercicio">
+        <h3>3. Mostrar/Ocultar Contenido</h3>
+        <button id="toggleBtn">Mostrar/Ocultar</button>
+        <div id="bloqueToggle" style="background-color: #f0f0f0; padding: 10px; margin-top: 10px;">
+            Este es el bloque de texto que se alterna entre visible e invisible.
+        </div>
+    </div>
+
+    <div class="ejercicio">
+        <h3>4. Cambiar Estilos</h3>
+        <p id="parrafoColor">Hazme colorido</p>
+        <button id="colorBtn">Cambiar color</button>
+    </div>
+
+    <div class="ejercicio">
+        <h3>5. Contador de Clics</h3>
+        <button id="contadorBtn">Haz clic</button>
+        <p>Veces presionado: <span id="contadorDisplay">0</span></p>
+    </div>
+
+    <div class="ejercicio">
+        <h3>6. Formulario con Validación</h3>
+        <form id="formulario6">
+            <label for="nombreInput">Nombre:</label>
+            <input type="text" id="nombreInput">
+            <br><br>
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="mensajeValidacion"></p>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
